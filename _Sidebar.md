@@ -1,6 +1,7 @@
 ## TownyMetadataTypes
 
 - [**Home**](https://github.com/SulkyWhale/TownyMetadataTypes/wiki)
+- [**Using Migrations**](https://github.com/SulkyWhale/TownyMetadataTypes/wiki/Using-Migrations)
 
 ---
 
